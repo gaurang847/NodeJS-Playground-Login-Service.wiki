@@ -1,0 +1,62 @@
+# The Initiation
+
+So, I joined this new start-up and their code stack was `Node.js` based.  
+I had no prior experience with Node.js or JavaScript as such.  
+While I still consider myself a JS noob and am still learning to tame the mighty kyuubi that JS is, I already feel I’ve come a long way from where I started. 
+
+I come from a Java background. I’ve done OCPJP certification and I prize the knowledge of OOPs concepts that it gave me.  
+The Java ecosystem is powered by its adherence to firm principles and OOP concepts.  
+This might be disliked by many newbies but it’s this same characteristic that is loved by Java veterans.  
+It’s like military. It might be tough on the new recruits but after you devout yourself to it, it becomes a part of you. It brings you stability, order, conformity. 
+
+Now, being the Java enthusiast that I’m, imagine the nightmares I’ve had when I was exposed to the hip culture of JavaScript.  
+There are no restrictions of any kind. All OOPs concepts thrown out of the window. AND, it's largely asynchronous.  
+Moreover, while Java's error handling is known for its robustness, JavaSript doesn’t even have a proper error-handling mechanism.  
+It's so flexible that I can write dirty code and get away with it. And if I haven't been vigilant and handled my errors right, it might break my entire single-threaded `Node.js` application.
+
+`Node package manager (npm)` lets anyone publish node packages. So, there could be many packages out there that are not well written. And you might use it in your project, thinking that it’s flawless, since it came from a *trusted source*.  
+But one of their methods could be faulty, might throw an error and you would totally miss it unless you have proper checks in place.  
+You can't even tell what kind of errors an external library can throw until, one day, it actually does!
+
+Consider this scenario.  
+There’s an external package X with a method that is faulty. 
+```javascript
+//library_method.js
+module.exports = function (){
+    throw new Error();
+}
+```
+You use this method without realizing it was faulty. It might work great while it is working.  
+Then, on one fine day, it'll throw an error. But this library-method error will get masked through the execution flow and you'll have to put extra effort in debugging.
+```javascript
+const library_method = require('library_method');
+function m1(){
+    library_method();          //the real source of error that you missed to handle
+    ...                        //you thought the error was in your code
+    return x;
+}
+function m2(){
+    let a;
+    try{a = m1()}
+    catch(e){a = 0}            //and handled it wrongly in calling method
+    return a;
+}
+function m3(){
+    let b = m2();              //Now, the erronous data will propagate through the system
+                               //until it finally causes a new error. Though sometimes, it might go unnoticed
+    return 10/b;               //Even if it does throw error, the stacktrace will point to m3(). Not library_method().
+                               //Not helpful while debugging
+}
+```
+In Java, if there's a faulty method that throws `CheckedException`, the code won't even compile until I either handle the error or specify that my method `m1()` could throw the same `CheckedException` using `throws` keyword. (More on Java exceptions [here][1])
+
+Now, I do not intend to make this a JS vs Java rant wiki.  
+It’s been just 3 months I’ve been working with JS and I already feel the leash around my neck when I go back to using Java every now and then.  
+
+Instead, I intend to share the knowledge I've gained so far.  
+The above problem is just something that has taken away my sleep and turned me paranoid over the code I write.  
+This wiki is about a Java enthusiast’s experience as he stepped into the JS ecosystem. 
+This project was what my team lead at my new workplace asked me to complete to get acquainted with Node.js. 
+And I’ve learned so much at this job that I felt I should document it. 
+
+[1]: https://www.geeksforgeeks.org/checked-vs-unchecked-exceptions-in-java/
