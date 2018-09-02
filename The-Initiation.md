@@ -1,5 +1,3 @@
-# The Initiation
-
 So, I joined this new start-up and their code stack was `Node.js` based.  
 I had no prior experience with Node.js or JavaScript as such.  
 While I still consider myself a JS noob and am still learning to tame the mighty kyuubi that JS is, I already feel I’ve come a long way from where I started. 
