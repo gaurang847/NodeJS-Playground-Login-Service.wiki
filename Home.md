@@ -54,7 +54,7 @@ Now, I do not intend to make this a JS vs Java rant wiki.
 It’s been just 3 months I’ve been working with JS and I already feel the leash around my neck when I go back to using Java every now and then.  
 
 Instead, I intend to share the knowledge I've gained so far.  
-The above problem is just something that has taken away my sleep since the time I've started programming in JavaScript and turned me paranoid over the code I write.  
+The above problem is just something that has taken away my sleep since the time I've started programming in JavaScript. And turned me paranoid over the code I write.  
 This wiki is about a Java enthusiast’s experience as he stepped into the JS ecosystem. 
 This project was what my team lead at my new workplace asked me to complete to get acquainted with Node.js. 
 And I’ve learned so much at this job that I felt I should document it. 
