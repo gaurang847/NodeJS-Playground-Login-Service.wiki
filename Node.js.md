@@ -17,12 +17,12 @@ The plus side is that since there's only one thread running, it is significantly
 (Imagine a big service like Netflix having its servers down for an hour all over the world because some random guy at Walmart put the wrong password while trying to log in. Now, you know the reason for my paranoia? )
 
 Also, Node.js is ***event-based***. More on that later.  
-But these are the features that people love of Node.js.
+But these are the features that people love Node.js for.
 - Being asynchronous makes it fast.
 - Being single-threaded makes it light on resources.
 - Being event-based makes the asynchronicity and single-threaded-ness possible.
 
-And thus, I believe if you're building something that you expect to scale, you should definitely consider a Node.js based stack for your project. However, if robustness is your concern, you might want to be careful.
+And thus, I believe if you want to build something quick that is supposed to be scalable, you should definitely consider a Node.js based stack for your project. However, if robustness and stability is your concern, you might want to be careful.
 
 [1]: https://expressjs.com
 [2]: https://proton-native.js.org/#/
