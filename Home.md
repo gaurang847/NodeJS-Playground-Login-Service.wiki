@@ -57,7 +57,9 @@ Instead, I intend to ELI5 all that I've learned so far.
 The above problem is just something that has taken away my sleep since the time I've started programming in JavaScript. And turned me paranoid over the code I write.  
 This wiki is about a Java enthusiast’s experience as he stepped into the JS ecosystem. 
 This project was what my team lead at my new workplace asked me to complete to get acquainted with Node.js. 
-And I’ve learned so much at this job that I felt I should document it. 
+And I’ve learned so much at this job that I felt I should document it.  
+However, this post [here][java vs javascript] does a good job of summarizing JS vs Java. Not as a rant either. But, in a more scientific way.
 
 [1]: https://www.geeksforgeeks.org/checked-vs-unchecked-exceptions-in-java/
 [2]: https://www.npmjs.com
+[java vs javascript]: https://www.infoworld.com/article/2883328/node-js/java-vs-nodejs-an-epic-battle-for-developer-mindshare.html
