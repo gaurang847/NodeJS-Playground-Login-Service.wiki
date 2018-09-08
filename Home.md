@@ -2,15 +2,15 @@
 
 So, I joined this new start-up and their code stack was `Node.js` based.  
 I had no prior experience with Node.js or JavaScript as such.  
-While I still consider myself a JS noob and am still learning to tame the mighty kyuubi that JS is, I already feel I’ve come a long way from where I started. 
+While I still consider myself a JS noob and am still learning to tame the mighty Kyuubi that JS is, I already feel I’ve come a long way from where I started. 
 
 I come from a Java background. I’ve done OCPJP certification and I prize the knowledge of OOPs concepts that it gave me.  
 The Java ecosystem is powered by its adherence to firm principles and OOP concepts.  
 This might be disliked by many newbies but it’s this same characteristic that is loved by Java veterans.  
-It’s like military. It might be tough on the new recruits but after you devout yourself to it, it becomes a part of you. It brings you stability, order, conformity. 
+It’s like the military. It might be tough on the new recruits but after you devote yourself to it, it becomes a part of you. It brings you stability, order, conformity. 
 
 Now, being the Java enthusiast that I’m, imagine the nightmares I’ve had when I was exposed to the hip culture of JavaScript.  
-There are no restrictions of any kind. All OOPs concepts thrown out of the window. AND, it's largely asynchronous.  
+There are no restrictions of any kind. All OOPs concepts are thrown out of the window. AND, it's largely asynchronous.  
 Moreover, while Java's error handling is known for its robustness, JavaSript doesn’t even have a proper error-handling mechanism.  
 It's so flexible that I can write dirty code and get away with it. And if I haven't been vigilant and handled my errors right, it might break my entire single-threaded `Node.js` application.
 
@@ -42,9 +42,9 @@ function m2(){
     return a;
 }
 function m3(){
-    let b = m2();              //Now, the erronous data will propagate through the system
+    let b = m2();              //Now, the erroneous data will propagate through the system
                                //until it finally causes a new error. Though sometimes, it might go unnoticed
-    return 10/b;               //Even if it does throw error, the stacktrace will point to m3(). Not library_method().
+    return 10/b;               //Even if it does throw an error, the stack trace will point to m3(). Not library_method().
                                //Not helpful while debugging
 }
 ```
@@ -53,7 +53,7 @@ In Java, if there's a faulty method that throws `CheckedException`, the code won
 Now, I do not intend to make this a JS vs Java rant wiki.  
 It’s been just 3 months I’ve been working with JS and I already feel the leash around my neck when I go back to using Java every now and then.  
 
-Instead, I intend to share the knowledge I've gained so far.  
+Instead, I intend to ELI5 all that I've learned so far.  
 The above problem is just something that has taken away my sleep since the time I've started programming in JavaScript. And turned me paranoid over the code I write.  
 This wiki is about a Java enthusiast’s experience as he stepped into the JS ecosystem. 
 This project was what my team lead at my new workplace asked me to complete to get acquainted with Node.js. 
