@@ -2,15 +2,16 @@
 
 So, I joined this new start-up and their code stack was `Node.js` based.  
 I had no prior experience with Node.js or JavaScript as such.  
-While I still consider myself a JS noob and am still learning to tame the mighty Kyuubi that JS is, I already feel I’ve come a long way from where I started. 
+While I still consider myself a JS noob and am still learning to tame the mighty Kyuubi that JS is, I already feel I’ve come a long way from where I started.  
+![Kyuubi](https://78.media.tumblr.com/tumblr_m6c78q8Y9H1rodbe1o1_r1_500.gif) 
 
-I come from a Java background. I’ve done OCPJP certification and I prize the knowledge of OOPs concepts that it gave me.  
+I come from a Java background. I’ve done OCPJP certification and I prize the knowledge of OOP concepts that it gave me.  
 The Java ecosystem is powered by its adherence to firm principles and OOP concepts.  
 This might be disliked by many newbies but it’s this same characteristic that is loved by Java veterans.  
 It’s like the military. It might be tough on the new recruits but after you devote yourself to it, it becomes a part of you. It brings you stability, order, conformity. 
 
 Now, being the Java enthusiast that I’m, imagine the nightmares I’ve had when I was exposed to the hip culture of JavaScript.  
-There are no restrictions of any kind. All OOPs concepts are thrown out of the window. AND, it's largely asynchronous.  
+There are no restrictions of any kind. All OOP concepts are thrown out of the window. AND, it's largely asynchronous.  
 Moreover, while Java's error handling is known for its robustness, JavaSript doesn’t even have a proper error-handling mechanism.  
 It's so flexible that I can write dirty code and get away with it. And if I haven't been vigilant and handled my errors right, it might break my entire single-threaded `Node.js` application.
 
@@ -48,7 +49,8 @@ function m3(){
                                //Not helpful while debugging
 }
 ```
-In Java, if there's a faulty method that throws `CheckedException`, the code won't even compile until I either handle the error or specify that my method `m1()` could throw the same `CheckedException` using `throws` keyword. (More on Java exceptions [here][1])
+In Java, if there's a faulty method that throws `CheckedException`, the code won't even compile until I either handle the error or specify that my method `m1()` could throw the same `CheckedException` using `throws` keyword. (More on Java exceptions [here][1])  
+So basically, if my compiler can tell that some code is going to cause error, it'll either force *me* to be a man and handle it myself or ask me to be responsible enough to notify any person who uses my code about the posibility of it throwing error (and what kind of error) and force *them* to handle it.  
 
 Now, I do not intend to make this a JS vs Java rant wiki.  
 It’s been just 3 months I’ve been working with JS and I already feel the leash around my neck when I go back to using Java every now and then.  
