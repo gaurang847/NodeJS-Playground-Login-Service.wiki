@@ -38,7 +38,8 @@ Thus, I belive you want to use Node.js if you:
 - want to build **network-heavy** applications
 - want to build something quick that is supposed to be scalable
 - want to build a real-time application
-- are going to deal with JSON data a lot
+- are going to deal with JSON data a lot  
+(Many NoSQL databases such as MongoDB and DynamoDB store data in JSON format)
 
 You might not want to go with Node.js if you
 - want to build **computation-heavy** applications
