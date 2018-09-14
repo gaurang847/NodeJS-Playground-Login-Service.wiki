@@ -90,10 +90,11 @@ function m1(){
 ```
 It is assumed here that the functions `getValueFromFile1()`, `getValueFromFile2()` and `printSumToFile3()` all return promises.
 
-If you haven't spent enough time with callbacks, you simply can't fathom and appreciate the awesomeness that promises are. So, I'd suggest spend some time with callbacks, get ~comfortable~ familiar enough with them and then move on to promises. (I don't see how anybody can ever get comfortable with callbacks)  
+If you haven't spent enough time with callbacks, you simply can't fathom and appreciate the awesomeness that promises are. So, I'd suggest spending some time with callbacks, get ~comfortable~ familiar enough with them and then move on to promises. (I don't see how anybody can ever get comfortable with callbacks)  
 And keep in mind promise-noobs that the main feature of promises is that it avoids callback-hell. So, do not make the mistake of getting yourself into a [promise-hell][promise-hell]. That'd be ridiculous.  
 If you want to learn more about promises, you might wanna read this [medium article][promise-medium].  
-If you are interested in understanding how promises might be working under the hood and how it provides a wrapper around callbacks, you might wanna read [this][promise-wicked-detail] and [this][promisejs-org].
+If you are interested in understanding how promises might be working under the hood and how it provides a wrapper around callbacks, you might wanna read [this][promise-wicked-detail] and [this][promisejs-org].  
+Also, [this Github Gist][point-of-promises] on the point of having promises - a must-read.
 
 [mdn-docs]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
 [promise-medium]: https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-promise-27fc71e77261
@@ -104,3 +105,4 @@ If you are interested in understanding how promises might be working under the h
 [callback-error-convention-SO]: https://stackoverflow.com/a/40512067/5968979
 [err-first-standardization]: http://fredkschott.com/post/2014/03/understanding-error-first-callbacks-in-node-js/
 [callback-last-SO]: https://stackoverflow.com/a/41394746/5968979
+[point-of-promises]: https://gist.github.com/domenic/3889970
