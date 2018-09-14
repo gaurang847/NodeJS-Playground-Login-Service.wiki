@@ -18,15 +18,16 @@ What if I use a timeout of 100ms and that usually works fine.
 But, sometimes if my internet is really slow, some network request could take over 500ms.  
 In that case, my code will only wait for 100ms and then move ahead with execution without fetching the result of network operation. My *synchronicity hack* fails.  
 
-The more serious problem is, however, is if I've set a timeout of 100ms.  
-But, most of the times the function call completes in 20ms. Then, about 80% of the system's time will be spent in doing nothing - idling.  
-Which beats the very purpose of asynchronicity that Node.js is built upon - the speed.
+The more serious problem is, however, is if I've set a timeout of 100ms. But, most of the times the function call completes in 20ms.  
+Then, the remaining 80ms will be spent in doing nothing - wasted in idling.  
+This is worse than a synchronous program as the synchronous program will block the execution for 20ms. But as soon as the blocking function returns, the program will proceed with its execution.  
+That's a complete 180° from the very purpose of asynchronicity that Node.js is built for.
 
 Surely, there has to be a better way, right?
 
 ### Welcome callbacks
 The idea behind callbacks is that, the result of an asynchronous function is not immediately available in the next line to the method call.  
-So instead, we bundle the next lines of code in a separate function (that we call the callback function by convention) and pass it as an argument to the async function. (That's right! You can pass entire functions as arguments to other functions in JavaScript.)  
+So instead, we bundle the next lines of code in a separate function (that we call the callback function by convention) and pass it as an argument to the async function. (That's right! You can pass entire functions as arguments to other functions in JavaScript. They're called [higher-order functions][higher-order-functions].)  
 The asynchronous function is then supposed to call the callback function once the result is ready.  
 Synchronous example:
 ```javascript
@@ -61,3 +62,4 @@ However, you should avoid using anonymous functions as callbacks as it quickly l
 
 [stack-overflow-asynchronous]: https://stackoverflow.com/a/14220323/5968979
 [callback-hell-SO]: https://stackoverflow.com/a/25098230/5968979
+[higher-order-functions]: https://hackernoon.com/effective-functional-javascript-first-class-and-higher-order-functions-713fde8df50a
