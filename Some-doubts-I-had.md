@@ -48,7 +48,7 @@ I just had a vague idea that asynchronicity meant that results of certain operat
 And I simply believed cascading the code into callbacks made the asynchronous code synchronous again.
 I thought that the time between the asynchronous call being made and the result being fetched is supposed to be handled by me. And that since I'm passing a callback that executes once the result is available, I'm practically making my code to wait for the result. And so, that's the same as synchronous code.  
 
-I asked my TL why do we have to write code in such whackadoo manner. And how do callbacks make asynchronous code synchronous anyway.  
+I asked my TL why do we have to write code in such wackadoo manner. And how do callbacks make asynchronous code synchronous anyway?  
 And he told me they don't. And that Node.js is [event-driven][nodejs-events].  
 And that's when it all started making sense.  
 It's not callbacks all the way down. There's a concrete floor below. That's made of events.  
@@ -67,9 +67,12 @@ function callback(innerCallback){
     eventEmitter.on('async job complete', innerCallback);   //somewhere down the callback chain
 }
 ```
-Once the async job is completed, it emits an event that'll calls the callback.  
+Once the async job is completed, it emits an event that'll call the callback.  
 But the Node.js thread won't be blocked until then. It is free to do any other tasks. And that's something Node.js handles automatically.  
 Once the async job is complete, the corresponding ~callback~ handler will be added to the Node.js stack for execution.
+
+If callbacks are the veins of your Node.js application, then events are its blood.  
+The callbacks might be visible on the outside. But if you cut an (asynchronous) callback open, you'll beyond a doubt find events.
 
 [callbacks-veins]: http://fredkschott.com/post/2014/03/understanding-error-first-callbacks-in-node-js/
 [callbacks-all-the-way-down]: https://en.wikipedia.org/wiki/Turtles_all_the_way_down
