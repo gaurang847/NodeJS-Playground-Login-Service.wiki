@@ -1,11 +1,11 @@
 # What is Node.js?
 I often get asked by my friends what Node.js is. And I often tell them the same thing.  
-JavaScript is limited to the browser. So, some people took the engine that powered JavaScript in Google Chrome and put it out on the table.  
+JavaScript is limited to the browser. So, some people took the engine that powered JavaScript in Google Chrome ([Chrome V8][javascript-engines]) and put it out on the table.  
 So that now, you can make JavaScript work outside of your browser. You can plug in various packages, modules, and middleware and use it to build web-apps ([Express.js][expressjs website]), desktop-apps ([Proton Native][proton native website]), and mobile-apps ([React Native][react native website]).  
 Since the outside environment is much larger and so very different from that of a browser, we consider *JavaScript-on-the-table* as a separate entity in itself and call it `Node.js`  
 
 If I still have their attention by this time after all the theory, I also tell them that just like JavaScript, Node.js is also ***asynchronous***.  
-That is, the program execution won't wait for your asynchronous method (a method that deals with I/O operations, network requests, database queries, etc) to return a result. So, if you write:
+That is, the program execution won't wait for an asynchronous method (a method that deals with I/O operations, network requests, database queries, etc) to return a result. So, if you write:
 ```javascript
 function async_method(){
     //database or I/O related code here that takes time
@@ -20,14 +20,15 @@ console.log(a)            //prints undefined
 The code after the method call will run without awaiting the result of `async_method` and variable `a` will have the value `undefined`.  
 
 This catches their attention. So, I also mention that Node.js is ***single-threaded***.  
-Unlike in an Apache server, where a thread is created on a per-user basis, a single thread is responsible for handling all the requests in Node.js.  
+Unlike in an Apache server, where a thread is generally created on a per-user basis, a single thread is responsible for handling all the requests in Node.js.  
 The plus side is that since there's only one thread running, it is significantly less intensive on the server RAM. But, the obvious downside is that a single unhandled error can kill the thread and bring the entire site down.  
 (Imagine a big service like Netflix having its servers down for an hour all over the world because some random guy at Walmart put the wrong password while trying to log in. Now, you know the reason for my paranoia?)
 
-Also, Node.js is ***event-based*** and it's [*event-loop*][event-loop video] makes it a great choice for real-time applications.  
-While in traditional client-server architecture, the client always initiates communication and the server sends a response, now we can have a two-way communication with the help of web-sockets.  
+Also, Node.js is ***event-driven*** and it's [*event-loop*][event-loop video] makes it a great choice for real-time applications.  
+While in traditional client-server architecture, the client always _initiates_ communication and the server _sends back_ a response, now we can have a two-way communication with the help of web-sockets.  
 Ideal for real-time applications such as chat-apps where a server-side emitter can be created that emits an event *to it's clients* whenever a message is received.  
-More info on HTTP and WebSockets [here][websockets stackoverflow] and [here][websockets medium].
+More info on HTTP and WebSockets [here][websockets stackoverflow] and [here][websockets medium].  
+It's not like WebSockets, or event-driven architecture in general, is exclusive to Node.js. But, it is fundamental to the Node.js architecture.
 
 All in all, these are the features that people love Node.js for.
 - Being asynchronous makes it fast.
@@ -58,3 +59,4 @@ You might not want to go with Node.js if you
 [event-loop video]: https://youtu.be/8aGhZQkoFbQ
 [node computation bottleneck]: https://stackoverflow.com/a/16802856/5968979
 [gopher medium article]: https://medium.com/digg-data/the-way-of-the-gopher-6693db15ae1f
+[javascript-engines]: https://en.wikipedia.org/wiki/JavaScript_engine#JavaScript_engines
