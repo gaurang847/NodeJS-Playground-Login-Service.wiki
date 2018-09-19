@@ -17,7 +17,7 @@ All OOP concepts are thrown out of the window.
 While Java's error handling is known for its robustness, JavaSript doesn’t even have a proper error-handling mechanism.  
 It is so flexible that I can write dirty code and get away with it. And if I haven't been vigilant and handled my errors right, it might break my entire single-threaded `Node.js` application.  
 Also, it's largely asynchronous.  
-So, consider JavaScript to be a world where even your most heinous crimes are easily forgiven and overlooked. And in fact, you'll have a hard time just trying to not be a criminal  
+So, consider JavaScript to be a world where even your most heinous crimes are easily forgiven and overlooked. And, in fact, you'll actually have a hard time just trying to not be a criminal  
 
 [Node package manager (npm)][2] lets anyone publish node packages. So, there could be many packages out there that are not well written. And you might use one in your project, thinking that it’s flawless, since it came from a *trusted source*.  
 But one of its methods could be faulty, might throw an error and you would totally miss it unless you have proper checks in place.  
