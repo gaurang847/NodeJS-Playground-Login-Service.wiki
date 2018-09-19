@@ -2,4 +2,4 @@
 * [Node.js](https://github.com/masquerade817/NodeJS-Initiation/wiki/Node.js)
 * [Callbacks](https://github.com/masquerade817/NodeJS-Initiation/wiki/Callbacks)
 * [Promises](https://github.com/masquerade817/NodeJS-Initiation/wiki/Promises)
-* [Some doubts I had with callbacks](https://github.com/masquerade817/NodeJS-Initiation/wiki/Some-doubts-I-had)
+* [Some doubts I had about callbacks](https://github.com/masquerade817/NodeJS-Initiation/wiki/Some-doubts-I-had)
