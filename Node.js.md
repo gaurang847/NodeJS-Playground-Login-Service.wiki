@@ -26,7 +26,7 @@ The plus side is that since there's only one thread running, it is significantly
 
 Also, Node.js is ***event-driven*** and it's [*event-loop*][event-loop video] makes it a great choice for real-time applications.  
 While in traditional client-server architecture, the client always _initiates_ communication and the server _sends back_ a response, now we can have a two-way communication with the help of web-sockets.  
-Ideal for real-time applications such as chat-apps where a server-side emitter can be created that emits an event *to it's clients* whenever a message is received.  
+Ideal for real-time applications such as chat-apps where a server-side emitter can be created that emits an event *to its clients* whenever a message is received.  
 More info on HTTP and WebSockets [here][websockets stackoverflow] and [here][websockets medium].  
 It's not like WebSockets, or event-driven architecture in general, is exclusive to Node.js. But, it is fundamental to the Node.js architecture.
 
@@ -35,7 +35,7 @@ All in all, these are the features that people love Node.js for.
 - Being single-threaded makes it light on resources.
 - Being event-based makes the asynchronicity and single-threaded-ness possible.
 
-Thus, I belive you want to use Node.js if you:
+Thus, I believe you would want to use Node.js if you:
 - want to build **network-heavy** applications
 - want to build something quick that is supposed to be scalable
 - want to build a real-time application
@@ -46,10 +46,14 @@ You might not want to go with Node.js if you
 - want to build **computation-heavy** applications
 - are concerned about robustness and stability
 - are concerned about concurrency
-    > I/O may not block the server but your code certainly does. If I call sleep for 5 seconds, my server will be unresponsive during that time.  
+    > I/O may not block the server but your code certainly does. If I call `sleep()` for 5 seconds, my server will be unresponsive during that time.  
     > — Alexandra Grant (From [The Way of the Gopher][gopher medium article])     
     
     Basically, if your Node.js based server receives a lot of requests concurrently (i.e. at the same time) requiring [computation-heavy][node computation bottleneck] work, your application is going to suffer.
+
+Now, I'd like to take a moment and mention here, after talking about all the features of Node.js, that Node.js is fairly new compared to other languages.  
+Node.js was officially released in 2010 and it has been growing rapidly since. ([Check Node.js timeline here][nodejs-timeline])  
+Other major programming systems such as Java, PHP and Python have been around from the 90s.
 
 [expressjs website]: https://expressjs.com
 [proton native website]: https://proton-native.js.org/#/
@@ -60,3 +64,4 @@ You might not want to go with Node.js if you
 [node computation bottleneck]: https://stackoverflow.com/a/16802856/5968979
 [gopher medium article]: https://medium.com/digg-data/the-way-of-the-gopher-6693db15ae1f
 [javascript-engines]: https://en.wikipedia.org/wiki/JavaScript_engine#JavaScript_engines
+[nodejs-timeline]: http://blog.builtinnode.com/post/a-history-of-node-js
