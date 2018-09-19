@@ -8,15 +8,19 @@ While I still consider myself a JS noob and am still learning to tame the mighty
 I come from a Java background. I’ve done OCPJP certification and I prize the knowledge of OOP concepts that it gave me.  
 The Java ecosystem is powered by its adherence to firm principles and OOP concepts.  
 This might be disliked by many newbies but it’s this same characteristic that is loved by Java veterans.  
-It’s like the military. It might be tough on the new recruits but after you devote yourself to it, it becomes a part of you. It brings you stability, order, conformity. 
+It’s like the military. It might be tough for the recruits but after you devote yourself to it, it becomes a part of you.  
+It brings you stability, order, conformity. And you get so used to it that the rest of the world feels flawed once you retire. 
 
 Now, being the Java enthusiast that I’m, imagine the nightmares I’ve had when I was exposed to the hip culture of JavaScript.  
-There are no restrictions of any kind. All OOP concepts are thrown out of the window. AND, it's largely asynchronous.  
-Moreover, while Java's error handling is known for its robustness, JavaSript doesn’t even have a proper error-handling mechanism.  
-It's so flexible that I can write dirty code and get away with it. And if I haven't been vigilant and handled my errors right, it might break my entire single-threaded `Node.js` application.
+They say JavaScript is very _flexible and forgiving_. I say it has no _discipline_.  
+All OOP concepts are thrown out of the window.  
+While Java's error handling is known for its robustness, JavaSript doesn’t even have a proper error-handling mechanism.  
+It is so flexible that I can write dirty code and get away with it. And if I haven't been vigilant and handled my errors right, it might break my entire single-threaded `Node.js` application.  
+Also, it's largely asynchronous.  
+So, consider JavaScript to be a world where even your most heinous crimes are easily forgiven and overlooked. And in fact, you'll have a hard time just trying to not be a criminal  
 
-[Node package manager (npm)][2] lets anyone publish node packages. So, there could be many packages out there that are not well written. And you might use it in your project, thinking that it’s flawless, since it came from a *trusted source*.  
-But one of their methods could be faulty, might throw an error and you would totally miss it unless you have proper checks in place.  
+[Node package manager (npm)][2] lets anyone publish node packages. So, there could be many packages out there that are not well written. And you might use one in your project, thinking that it’s flawless, since it came from a *trusted source*.  
+But one of its methods could be faulty, might throw an error and you would totally miss it unless you have proper checks in place.  
 You can't even tell what kind of errors an external library can throw until, one day, it actually does!
 
 Consider this scenario.  
@@ -50,15 +54,14 @@ function m3(){
 }
 ```
 In Java, if there's a faulty method that throws `CheckedException`, the code won't even compile until I either handle the error or specify that my method `m1()` could throw the same `CheckedException` using `throws` keyword. (More on Java exceptions [here][1])  
-So basically, if my compiler can tell that some code is going to cause error, it'll either force *me* to be a man and handle it myself or ask me to be responsible enough to notify any person who uses my code about the posibility of it throwing error (and what kind of error) and force *them* to handle it.  
+So basically, if my compiler can tell that some code is dicey and can cause a problem, it'll either *force me* to be a man and handle the problem myself. Or ask me to be responsible enough to notify any person who uses my code, about the problem and *force them* to handle it.  
 
 Now, I do not intend to make this a JS vs Java rant wiki.  
 It’s been just 3 months I’ve been working with JS and I already feel the leash around my neck when I go back to using Java every now and then.  
 
 Instead, I intend to ELI5 all that I've learned so far.  
 The above problem is just something that has taken away my sleep since the time I've started programming in JavaScript. And turned me paranoid over the code I write.  
-This wiki is about a Java enthusiast’s experience as he stepped into the JS ecosystem. 
-This project was what my team lead at my new workplace asked me to complete to get acquainted with Node.js. 
+This project was what my team lead at my new workplace asked me to complete to get acquainted with Node.js.  
 And I’ve learned so much at this job that I felt I should document it.  
 However, this post [here][java vs javascript] does a good job of summarizing JS vs Java. Not as a rant either. But, in a more scientific way.
 
