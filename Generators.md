@@ -80,5 +80,3 @@ But roughly yes, generators are just closures with the `next()` function under t
 [closures]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
 [mozilla-generators]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_Generators
 [medium-generators]: https://medium.com/dailyjs/a-simple-guide-to-understanding-javascript-es6-generators-d1c350551950
-[mdn-await]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/await
-[async-generators-medium]: https://medium.com/front-end-hacking/modern-javascript-and-asynchronous-programming-generators-yield-vs-async-await-550275cbe433
