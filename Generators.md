@@ -1,5 +1,3 @@
-In the last post, I mentioned that async/await is a wrapper around promises. Well, more like, async/await is a wrapper around promises **+ generators**.
-
 What are generators?  
 Generators were introduced in ES6.  
 They are functions that return _generator objects_.  
@@ -75,10 +73,6 @@ console.log(fibGen.next().value);
 
 Now, I believe this is a lot more convoluted and unconventional to write. Especially to JS noobs who're unfamiliar with [JavaScript closures][closures].  
 But roughly yes, generators are just closures with the `next()` function under the hood.  
-
-## So, how is this connected to async/await?
-[This][async-generators-medium] medium post does a great job of explaining just that.  
-Read about the basic usage of async/await in the [MDN docs][mdn-await].  
 
 [iterator-protocol]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols
 [java-scanner]: https://stackoverflow.com/questions/31153006/why-does-scanner-implement-iteratorstring
