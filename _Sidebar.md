@@ -2,4 +2,7 @@
 * [Node.js](https://github.com/masquerade817/NodeJS-Initiation/wiki/Node.js)
 * [Callbacks](https://github.com/masquerade817/NodeJS-Initiation/wiki/Callbacks)
 * [Promises](https://github.com/masquerade817/NodeJS-Initiation/wiki/Promises)
+* [Generators](https://github.com/masquerade817/NodeJS-Initiation/wiki/Generators)
+* [Async/await](https://github.com/masquerade817/NodeJS-Initiation/wiki/Async-await)
 * [Some doubts I had about callbacks](https://github.com/masquerade817/NodeJS-Initiation/wiki/Some-doubts-I-had)
+* [Evolution of approaches for writing asynchronous code in JavaScript](https://github.com/masquerade817/NodeJS-Initiation/wiki/Evolution-of-asynchronous-code-writing-approaches)
