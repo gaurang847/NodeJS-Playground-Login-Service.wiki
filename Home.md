@@ -55,6 +55,7 @@ function m3(){
 ```
 In Java, if there's a faulty method that throws `CheckedException`, the code won't even compile until I either handle the error or specify that my method `m1()` could throw the same `CheckedException` using `throws` keyword. (More on Java exceptions [here][1])  
 So basically, if my compiler can tell that some code is dicey and can cause a problem, it'll either *force me* to be a man and handle the problem myself. Or ask me to be responsible enough to notify any person who uses my code, about the problem and *force them* to handle it.  
+In JavaScript, I wonder how many people even know that there are [7 core error types][error-types-js] in JavaScript.
 
 Now, I do not intend to make this a JS vs Java rant wiki.  
 It’s been just 3 months I’ve been working with JS and I already feel the leash around my neck when I go back to using Java every now and then.  
@@ -68,3 +69,4 @@ However, this post [here][java vs javascript] does a good job of summarizing JS 
 [1]: https://www.geeksforgeeks.org/checked-vs-unchecked-exceptions-in-java/
 [2]: https://www.npmjs.com
 [java vs javascript]: https://www.infoworld.com/article/2883328/node-js/java-vs-nodejs-an-epic-battle-for-developer-mindshare.html
+[error-types-js]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error#Error_types
