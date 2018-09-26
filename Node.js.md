@@ -55,7 +55,7 @@ Now, I'd like to take a moment and mention here, after talking about all the fea
 Node.js was officially released in 2010 and it has been growing rapidly since. ([Check Node.js timeline here][nodejs-timeline])  
 Other major programming systems such as Java, PHP and Python have been around from the 90s.
 
-One thing to note at this point is, you'll find terms like EcmaScript, EcmaScript-262, ES6, ES2015 a lot.  
+One thing to note at this point is, you'll find terms like _EcmaScript, EcmaScript-262, ES6, ES2015_ a lot.  
 This [medium article][ecmascript-medium] does a great job of explaining what EcmaScript is and how it's related to JavaScript.
 
 [expressjs website]: https://expressjs.com
