@@ -60,7 +60,7 @@ In JavaScript, I wonder how many people even know that there are [7 core error t
 Now, I do not intend to make this a JS vs Java rant wiki.  
 It’s been just 3 months I’ve been working with JS and I already feel the leash around my neck when I go back to using Java every now and then.  
 
-Instead, I intend to ELI5 all that I've learned so far.  
+Instead, I intend to ELI5 (_Explain Like I'm Five_) all that I've learned so far.  
 The above problem is just something that has taken away my sleep since the time I've started programming in JavaScript. And turned me paranoid over the code I write.  
 This project was what my team lead at my new workplace asked me to complete to get acquainted with Node.js.  
 And I’ve learned so much at this job that I felt I should document it.  
