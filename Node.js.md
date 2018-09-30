@@ -56,7 +56,9 @@ Node.js was officially released in 2010 and it has been growing rapidly since. (
 Other major programming systems such as Java, PHP and Python have been around from the 90s.
 
 One thing to note at this point is, you'll find terms like _EcmaScript, EcmaScript-262, ES6, ES2015_ a lot.  
-This [medium article][ecmascript-medium] does a great job of explaining what EcmaScript is and how it's related to JavaScript.
+This [medium article][ecmascript-medium] does a great job of explaining what EcmaScript is and how it's related to JavaScript.  
+Simply put, EcmaScript is the recipe. JavaScript is the cake.  
+It's not the only ~dialect~ cake though. There's also [ActionScript][actionscript] (which was pretty popular when Adobe Flash was a thing) and [JScript][jscript].  
 
 [expressjs website]: https://expressjs.com
 [proton native website]: https://proton-native.js.org/#/
@@ -69,3 +71,5 @@ This [medium article][ecmascript-medium] does a great job of explaining what Ecm
 [javascript-engines]: https://en.wikipedia.org/wiki/JavaScript_engine#JavaScript_engines
 [nodejs-timeline]: http://blog.builtinnode.com/post/a-history-of-node-js
 [ecmascript-medium]: https://medium.freecodecamp.org/whats-the-difference-between-javascript-and-ecmascript-cba48c73a2b5
+[actionscript]: https://en.wikipedia.org/wiki/ActionScript
+[jscript]: https://en.wikipedia.org/wiki/JScript
