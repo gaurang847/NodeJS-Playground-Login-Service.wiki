@@ -30,7 +30,7 @@ function m1(){
 ```
 For someone like me, accustomed to writing synchronous code, this was pretty unintuitive. It still is.  
 Also, the nested callbacks look ugly and introduce [callback hell][callbackhell-com].  
-You CAN write the callbacks as separate functions as mentioned on the callbackhell website. But, it makes the code even more unintuitive.
+You CAN write the callbacks as separate functions as mentioned on the callbackhell website. But, it makes the code even more unintuitive to write.
 ```javascript
 function m1(){
     getValueFromFile1(m2);              //1st break point
@@ -44,7 +44,7 @@ function m3(a, b){
 }
 function m4(){console.log('Success')}
 ```
-You'll also have to ensure that appropriate context is passed from the calling function to the callback in this approach. In the approach, the context was directly available to the callback function due to the formation of a [closure][closure].
+You'll also have to ensure that appropriate context is passed from the calling function to the callback in this approach. In the approach with callback hell, the context was directly available to the callback function due to the formation of a [closure][closure].  
 As the execution goes through a sequence of functions, certain variables and constants will be required to be made available throughout the nested chain of callbacks.  
 For example, the value of `a` has to be passed through `getValueFromFile2()` to `m3()` along with `b` so that the `sum` can be calculated.  
 So, whenever you're writing asynchronous code, you need to
@@ -88,7 +88,7 @@ function m1(){
     })
 }
 ```
-It is assumed here that the functions `getValueFromFile1()`, `getValueFromFile2()` and `printSumToFile3()` all return promises.
+It is assumed here that the functions `getValueFromFile1()`, `getValueFromFile2()` and `printSumToFile3()` all **return promises**.
 
 If you haven't spent enough time with callbacks, you simply can't fathom and appreciate the awesomeness that promises are. So, I'd suggest spending some time with callbacks, get ~comfortable~ familiar enough with them and then move on to promises. (I don't see how anybody can ever get comfortable with callbacks)  
 And keep in mind promise-noobs that the main feature of promises is that it avoids callback-hell. So, do not make the mistake of getting yourself into a [promise-hell][promise-hell]. That'd be ridiculous.  
