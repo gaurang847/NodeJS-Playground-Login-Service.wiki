@@ -1,7 +1,7 @@
 I remember the first time I came across JavaScript's asynchronicity.  
 I was making a very simple form that takes some parameters from the user, does some database queries, and displays the result.  
 I had never worked with JavaScript before; except for writing basic field validations in HTML forms.  
-And for the sweet summer-child that I was, I was so ignorant of the existence of asynchronicity that it took me 3 days of self-doubt to finally realize that I was not insane. That it was the characteristic of JavaScript to not wait for the results of blocking operations like database calls.  
+And being my sweet summer-child self, I was so ignorant of the existence of asynchronicity that it took me 3 days of self-doubt to finally realize that I was not insane. That it was the characteristic of JavaScript to not wait for the results of blocking operations like database calls.  
 And that there was nothing wrong with my code. *Except that there was.*
 
 So, I googled it and found this great [StackOverflow answer][stack-overflow-asynchronous].  
@@ -10,7 +10,7 @@ So, I scrolled down and saw something about `async/await` and it looked neat. So
 Obviously, that didn't work and I ended up using `setTimeout()` instead.  
 From that day on, I started dreading JavaScript.  
 And yet, the daredevil me went ahead and got myself a job in a company with Node.js based tech-stack.  
-Only after joining did I actually learn how to write asynchronous code. Thanks to my team and this Initiation project.  
+Only after joining did I actually learn how to write asynchronous code. Thanks to my team!  
 Until then, I just kept abusing `setTimeout()` to get synchronous behavior; even in my interview coding test.
 
 The problem with that approach is, however, that you can't predict how long an asynchronous operation will take.
@@ -26,7 +26,7 @@ That's a complete 180° from the very purpose of asynchronicity that Node.js is 
 Surely, there has to be a better way, right?
 
 ### Welcome callbacks
-The idea behind callbacks is that, the result of an asynchronous function is not immediately available in the next line to the method call.  
+The idea behind callbacks is that the result of an asynchronous function is not immediately available in the next line to the method call.  
 So instead, we bundle the next lines of code in a separate function (that we call the callback function by convention) and pass it as an argument to the async function. (That's right! You can pass entire functions as arguments to other functions in JavaScript. They're called [higher-order functions][higher-order-functions].)  
 The asynchronous function is then supposed to call the callback function once the result is ready.  
 Synchronous example:
@@ -50,7 +50,7 @@ function getCountFromDatabase(callback){   //The asynchronous function is suppos
 }
 ```
 
-Instead of defining a separate function, people often create an anonymous function and pass it directly to the asynchronous function while calling it.
+Instead of defining a separate function, people often create an [anonymous function][anonymous-function] and pass it directly to the asynchronous function while calling it.
 ```javascript
 getCountFromDatabase(function(count){      //This is the same printCount() function
     console.log(count);                    //except that is not defined separately
@@ -58,8 +58,9 @@ getCountFromDatabase(function(count){      //This is the same printCount() funct
                                            //directly to the asynchronous function
 ```
 
-However, you should avoid using anonymous functions as callbacks as it quickly leads to [callback hell][callback-hell-SO].
+However, some might recommend avoiding usage of anonymous functions for callbacks as it quickly leads to [callback hell][callback-hell-SO].
 
 [stack-overflow-asynchronous]: https://stackoverflow.com/a/14220323/5968979
 [callback-hell-SO]: https://stackoverflow.com/a/25098230/5968979
 [higher-order-functions]: https://hackernoon.com/effective-functional-javascript-first-class-and-higher-order-functions-713fde8df50a
+[anonymous-function]: http://helephant.com/2008/08/23/javascript-anonymous-functions/
