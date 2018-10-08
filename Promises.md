@@ -12,30 +12,7 @@ function m1(){
     console.log('Success.');
 }
 ```
-Asynchronous equivalent:
-```javascript
-function m1(){
-    getValueFromFile1(m2);              //1st break point
-}
-function m2(a){
-    getValueFromFile2(a, m3);           //2nd break point
-}
-function m3(a, b){
-    let sum = a + b;
-    printSumToFile3(sum, m4);           //3rd break point
-}
-function m4(){console.log('Success')}
-```
-You'll also have to ensure that appropriate context is passed from the calling function to the callback.  
-As the execution goes through a sequence of functions, certain variables and constants will be required to be made available throughout the nested chain of callbacks.  
-For example, the value of `a` has to be passed through `getValueFromFile2()` to `m3()` along with `b` so that the `sum` can be calculated.  
-So, whenever you're writing asynchronous code, you need to
-1. break the code into callbacks whenever asynchronous calls are made
-2. ensure that appropriate context (parameters) is passed to the callback and handled by it
-
-For someone like me, accustomed to writing synchronous code, this was pretty unintuitive. It still is.  
-And if this async example was unintuitive or unreadable, [callback-hell][callbackhell-com] makes it worse.  
-Asynchronous equivalent with callback-hell:
+Asynchronous equivalent (With callback hell):
 ```javascript
 function m1(){
     let a, b;
@@ -51,6 +28,29 @@ function m1(){
     })
 }
 ```
+For someone like me, accustomed to writing synchronous code, this was pretty unintuitive. It still is.  
+Also, the nested callbacks look ugly and introduce [callback hell][callbackhell-com].  
+You CAN write the callbacks as separate functions as mentioned on the callbackhell website. But, it makes the code even more unintuitive.
+```javascript
+function m1(){
+    getValueFromFile1(m2);              //1st break point
+}
+function m2(a){
+    getValueFromFile2(a, m3);           //2nd break point
+}
+function m3(a, b){
+    let sum = a + b;
+    printSumToFile3(sum, m4);           //3rd break point
+}
+function m4(){console.log('Success')}
+```
+You'll also have to ensure that appropriate context is passed from the calling function to the callback in this approach. In the approach, the context was directly available to the callback function due to the formation of a [closure][closure].
+As the execution goes through a sequence of functions, certain variables and constants will be required to be made available throughout the nested chain of callbacks.  
+For example, the value of `a` has to be passed through `getValueFromFile2()` to `m3()` along with `b` so that the `sum` can be calculated.  
+So, whenever you're writing asynchronous code, you need to
+1. break the code into callbacks whenever asynchronous calls are made
+2. ensure that appropriate context (parameters) is passed to the callback and handled by it
+
 Take up any simple project in Node.js and try writing it entirely using callbacks. You'll know that if it's so difficult to read, it's even more difficult to write.
 
 **NOTE:** It's a convention that the first argument in a callback will be an [error object][callback-error-convention-SO] and the last argument will be another callback.  
@@ -106,3 +106,4 @@ Also, [this Github Gist][point-of-promises] on the point of having promises - a 
 [err-first-standardization]: http://fredkschott.com/post/2014/03/understanding-error-first-callbacks-in-node-js/
 [callback-last-SO]: https://stackoverflow.com/a/41394746/5968979
 [point-of-promises]: https://gist.github.com/domenic/3889970
+[closure]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
