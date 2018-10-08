@@ -51,7 +51,7 @@ You might not want to go with Node.js if you
     
     Basically, if your Node.js based server receives a lot of requests concurrently (i.e. at the same time) requiring [computation-heavy][node computation bottleneck] work, your application is going to suffer.
 
-Now, I'd like to take a moment and mention here, after talking about all the features of Node.js, that Node.js is fairly new compared to other languages.  
+Now, I'd like to take a moment to mention here, after talking about all the features of Node.js, that Node.js is fairly new compared to other languages.  
 Node.js was officially released in 2010 and it has been growing rapidly since. ([Check Node.js timeline here][nodejs-timeline])  
 Other major programming systems such as Java, PHP and Python have been around from the 90s.
 
