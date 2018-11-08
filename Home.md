@@ -1,6 +1,6 @@
 # The Initiation
 
-_This series is intended for people who have somewhere between beginner to intermediate level of JavaScript knowledge - someone who knows how JavaScript constructs work but not why._  
+_This series is intended for people who have somewhere between beginner to intermediate level of JavaScript knowledge - someone who is already familiar with the major JavaScript constructs._  
 
 So, I joined this new start-up and their code stack was `Node.js` based.  
 I had no prior experience with Node.js or JavaScript as such.  
