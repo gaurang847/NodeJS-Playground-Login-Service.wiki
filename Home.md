@@ -56,6 +56,12 @@ function m3(){
                                //Not helpful while debugging
 }
 ```
+Now, this was a very crude example. But, the basic point I'm trying to convey is, I've trust issues with JavaScript and I take any code written in JavaScript with a grain of salt.  
+For small-scale projects, it might not be a big deal.  
+But for any industry level application, it is very easy to form an unmaintainable jungle of code if proper coding standards and conventions are not followed.  
+Now, while most organizations do have their coding standards and conventions decided at the start of the project, I'm just saying that JavaScript's flexibility adds a certain level of difficulty to it
+And since JavaScript is so flexible, it's an added responsibility on the organization's part to determine appropriate coding standards and conventions for the developers to use.
+
 In Java, if there's a faulty method that throws `CheckedException`, the code won't even compile until I either handle the error or specify that my method `m1()` could throw the same `CheckedException` using `throws` keyword. (More on Java exceptions [here][exceptions])  
 So basically, if my compiler can tell that some code is dicey and can cause a problem, it'll either *force me* to be a man and handle the problem myself. Or ask me to be responsible enough to notify any person who uses my code, about the problem and *force them* to handle it.  
 In JavaScript, I wonder how many people even know that there are [7 core error types][error-types-js] present. I wonder if anyone uses them.
