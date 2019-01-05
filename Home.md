@@ -57,6 +57,11 @@ function m3(){
 }
 ```
 Now, this was a very crude example. But, the basic point I'm trying to convey is, I've trust issues with JavaScript and I take any code written in JavaScript with a grain of salt.  
+TODO: include
+https://www.kb.cert.org/vuls/id/319816/
+https://github.com/joaojeronimo/rimrafall
+https://medium.freecodecamp.org/what-i-learned-from-showing-my-work-on-hacker-news-48c54d78d5f4
+
 For small-scale projects, it might not be a big deal.  
 But for any industry level application, it is very easy to form an unmaintainable jungle of code if proper coding standards and conventions are not followed.  
 Now, while most organizations do have their coding standards and conventions decided at the start of the project, I'm just saying that JavaScript's flexibility adds a certain level of difficulty to it
